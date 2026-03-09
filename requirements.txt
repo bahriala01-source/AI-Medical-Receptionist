@@ -1,0 +1,8 @@
+openai-whisper==20231117
+numpy<2.0.0
+sounddevice==0.4.6
+scipy==1.13.1
+requests==2.32.3
+pyttsx3==2.90
+python-dotenv==1.0.1
+google-genai==0.3.0
